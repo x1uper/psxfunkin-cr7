@@ -12,6 +12,8 @@ all: \
 	iso/characters/gf/main.arc \
 	iso/characters/gf/speaker.tim \
 	iso/stages/week1/back.arc \
+	iso/stages/stadio/back.arc \
+	iso/characters/cr7/main.arc \
 
 iso/%.tim: iso/%.png
 	tools/funkintimpak/funkintimpak $@ $<
@@ -33,6 +35,12 @@ iso/characters/gf/main.arc: iso/characters/gf/gf0.tim iso/characters/gf/gf1.tim 
 
 # Week 1
 iso/stages/week1/back.arc: iso/stages/week1/back0.tim iso/stages/week1/back1.tim
+
+# CR7
+iso/characters/cr7/main.arc: iso/characters/cr7/idle0.tim iso/characters/cr7/idle1.tim iso/characters/cr7/left.tim iso/characters/cr7/down.tim iso/characters/cr7/up.tim iso/characters/cr7/right.tim
+
+# Stadio
+iso/stages/stadio/back.arc: iso/stages/stadio/back0.tim iso/stages/stadio/back1.tim
 
 clean:
 	echo "Cleaning .arc and .tim files:"

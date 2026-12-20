@@ -18,11 +18,14 @@ static const XA_TrackDef xa_tracks[] = {
 	//WEEK1B.XA
 	{XA_Week1B, XA_LENGTH(8667)}, //XA_Dadbattle
 	{XA_Week1B, XA_LENGTH(6800)}, //XA_Tutorial
+	//WEEK2A.XA
+	{XA_Week2A, XA_LENGTH(8880)}, //XA_Cr7
 };
 
 static const char *xa_paths[] = {
 	"\\SONGS\\MENU.MUS;1",   //XA_Menu
 	"\\SONGS\\WEEK1A.MUS;1", //XA_Week1A
 	"\\SONGS\\WEEK1B.MUS;1", //XA_Week1B
+	"\\SONGS\\WEEK2A.MUS;1", //XA_Week2A
 	NULL,
 };

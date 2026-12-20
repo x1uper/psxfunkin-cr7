@@ -58,3 +58,18 @@
 		
 		StageId_Tutorial, 0
 	},
+	{ //StageId_Cr7
+		//Characters
+		{"\\CHAR\\BF.CHR;1", 	FIXED_DEC(60,1),  	FIXED_DEC(100,1)},
+		{"\\CHAR\\CR7.CHR;1", FIXED_DEC(-120,1),  FIXED_DEC(100,1)},
+		{"\\CHAR\\GF.CHR;1",  FIXED_DEC(0,1),  		FIXED_DEC(-10,1)},
+		
+		//Stage background
+		Back_Stadio_New,
+		
+		//Song info
+		2, 1,
+		XA_Cr7, 0,
+		
+		StageId_Cr7, 0
+	},

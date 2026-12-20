@@ -723,6 +723,7 @@ void Menu_Tick(void)
 			} menu_options[] = {
 				{NULL, StageId_Tutorial, "TUTORIAL", {"TUTORIAL", NULL, NULL}},
 				{"1", StageId_Bopeebo, "DADDY DEAREST", {"BOPEEBO", "FRESH", "DADBATTLE"}},
+				{"2", StageId_Cr7, "SIUUU", {"CR7", NULL, NULL}},
 			};
 			
 			//Initialize page
@@ -854,6 +855,7 @@ void Menu_Tick(void)
 				{StageId_Bopeebo, 0xFF9271FD, "BOPEEBO", 1},
 				{StageId_Fresh, 0xFF9271FD, "FRESH", 1},
 				{StageId_DadBattle, 0xFF9271FD, "DADBATTLE", 1},
+				{StageId_Cr7, 0xFF9271FD, "CR7", 3},
 			};
 			
 			//Initialize page
